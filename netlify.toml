@@ -1,0 +1,7 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The repository currently holds only static files (no package.json, no framework),
+# so there is no build step: Netlify publishes the repository root as-is.
+# Once an app is added, set `command` and point `publish` at its output folder.
+[build]
+  publish = "."
